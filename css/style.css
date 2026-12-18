@@ -26,7 +26,8 @@ a {
 
 .site-header {
 	width: 100%;
-	background: var(--paper);
+	background: var(--ink);
+	color: #fff;
 }
 
 .announcement-bar {
@@ -163,8 +164,8 @@ a {
 	justify-content: center;
 	gap: clamp(24px, 4vw, 58px);
 	padding: 0 24px;
-	border-top: 1px solid var(--line);
-	border-bottom: 1px solid var(--line);
+	border-top: 1px solid rgb(255 255 255 / 16%);
+	border-bottom: 1px solid rgb(255 255 255 / 16%);
 }
 
 .category-nav a {
