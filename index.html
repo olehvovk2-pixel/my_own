@@ -3,9 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#171717">
+    <meta name="description" content="Shop the latest finds at Olegs.">
+    <title>Olegs — Shop the good stuff</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    
+    <header class="site-header">
+        <div class="announcement-bar">
+            <p>GOOD THINGS, RIGHT THIS WAY<span aria-hidden="true">✦</span> FREE SHIPPING ON ORDERS OVER $50</p>
+        </div>
+
+        <div class="header-main">
+            <a class="brand" href="#" aria-label="Olegs home">
+                <span class="brand-mark" aria-hidden="true">O</span>
+                <span>olegs<span class="brand-period">.</span></span>
+            </a>
+
+            <nav class="primary-nav" aria-label="Main navigation">
+                <a href="#new">New & noteworthy</a>
+                <a href="#shop">Shop all</a>
+                <a href="#about">Our story</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-button search-button" type="button" aria-label="Search">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+                </button>
+                <a class="icon-button account-button" href="#account" aria-label="Your account">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.8 20c.7-3.5 3.3-5.3 7.2-5.3s6.5 1.8 7.2 5.3"></path></svg>
+                </a>
+                <a class="bag-link" href="#cart" aria-label="Shopping bag, 0 items">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 8.5h13l1 12h-15l1-12Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+                    <span class="bag-count">0</span>
+                </a>
+            </div>
+        </div>
+
+        <nav class="category-nav" aria-label="Shop categories">
+            <a href="#pantry">Pantry</a>
+            <a href="#drinks">Drinks</a>
+            <a href="#home">Home</a>
+            <a href="#beauty">Beauty</a>
+            <a href="#gifts">Gifts</a>
+            <a class="category-featured" href="#sale">The good stuff <span aria-hidden="true">↗</span></a>
+        </nav>
+    </header>
 </body>
 </html>
