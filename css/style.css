@@ -541,6 +541,14 @@ a {
 .image-snack { background: #eadbce; }
 .image-candle { background: #ddd4c6; }
 .image-tote { background: #e6e2d9; }
+.image-serum { background: #e8dfd3; }
+.image-cookies { background: #eadbc9; }
+.image-mug { background: #e7ded2; }
+.image-hand-cream { background: #eadfdc; }
+.image-granola { background: #e8dec9; }
+.image-plant { background: #dce5d8; }
+.image-journal { background: #e2ddd5; }
+.image-trail-mix { background: #e9dfd0; }
 
 .product-badge {
 	position: absolute;
@@ -602,6 +610,22 @@ a {
 
 .product-info span {
 	white-space: nowrap;
+}
+
+.sale-prices {
+	display: flex;
+	align-items: baseline;
+	gap: 7px;
+	white-space: nowrap;
+}
+
+.sale-prices .sale-price {
+	color: #c94d0a;
+}
+
+.sale-prices del {
+	color: #77716c;
+	font-size: 10px;
 }
 
 .product-detail {
