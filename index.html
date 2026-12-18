@@ -258,6 +258,23 @@
                 <button class="filter-apply" type="button">Show <span class="result-count">12</span> items</button>
             </div>
         </aside>
+
+        <section class="newsletter-section page-shell" aria-labelledby="newsletter-title">
+            <div class="newsletter-copy">
+                <p class="newsletter-eyebrow">A LITTLE GOOD IN YOUR INBOX</p>
+                <h2 id="newsletter-title">Get on the <span>good list.</span></h2>
+                <p>New finds, special deals, and the occasional excuse to treat yourself.</p>
+            </div>
+            <form class="newsletter-form" id="newsletter-form">
+                <label class="visually-hidden" for="newsletter-email">Email address</label>
+                <div class="newsletter-input-row">
+                    <input id="newsletter-email" name="email" type="email" placeholder="Your email address" autocomplete="email" required>
+                    <button type="submit">Sign me up <span aria-hidden="true">↗</span></button>
+                </div>
+                <p class="newsletter-note">This demo form doesn't send or store your email.</p>
+                <p class="newsletter-status" id="newsletter-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
     </main>
 
     <footer class="site-footer" id="about">

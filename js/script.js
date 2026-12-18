@@ -8,6 +8,8 @@ const filterCount = document.querySelector('.filter-count');
 const resultCount = document.querySelector('.result-count');
 const products = [...document.querySelectorAll('.product-card')];
 const filterInputs = [...filterDrawer.querySelectorAll('input[type="checkbox"]')];
+const newsletterForm = document.querySelector('#newsletter-form');
+const newsletterStatus = document.querySelector('#newsletter-status');
 
 function selectedValues(name) {
     return filterInputs
@@ -98,3 +100,9 @@ document.addEventListener('keydown', (event) => {
 
 updatePreviewCount();
 updateActiveFilterCount();
+
+newsletterForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    newsletterStatus.textContent = "Thanks! This demo doesn't send or store your email.";
+    newsletterForm.reset();
+});
