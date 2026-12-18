@@ -536,11 +536,14 @@ a {
 	left: 0;
 	z-index: 1001;
 	width: min(390px, 90vw);
+	height: 100vh;
 	height: 100dvh;
 	flex-direction: column;
 	padding: 30px 28px 24px;
 	background: var(--paper);
 	box-shadow: 14px 0 40px rgb(0 0 0 / 16%);
+	overscroll-behavior: contain;
+	overflow-y: auto;
 	transform: translateX(-105%);
 	transition: transform 260ms cubic-bezier(0.2, 0.75, 0.25, 1);
 }
@@ -1163,7 +1166,7 @@ a {
 	}
 
 	.hero h1 {
-		font-size: 58px;
+		font-size: clamp(42px, 12vw, 58px);
 	}
 
 	.hero-description {
@@ -1206,6 +1209,16 @@ a {
 		padding: 46px 0 54px;
 	}
 
+	.section-heading {
+		align-items: flex-start;
+		flex-direction: column;
+		gap: 16px;
+	}
+
+	.section-heading h2 {
+		font-size: clamp(32px, 9vw, 40px);
+	}
+
 	.newsletter-section {
 		gap: 18px;
 		margin-bottom: 40px;
@@ -1232,6 +1245,8 @@ a {
 
 	.product-info {
 		align-items: flex-start;
+		flex-direction: column;
+		gap: 4px;
 	}
 
 	.product-info h3,
@@ -1241,5 +1256,49 @@ a {
 
 	.product-detail {
 		font-size: 9px;
+	}
+}
+
+@media (max-width: 360px) {
+	.header-main,
+	.footer-inner {
+		width: calc(100% - 24px);
+	}
+
+	.page-shell {
+		width: calc(100% - 24px);
+	}
+
+	.hero-copy {
+		padding-right: 20px;
+		padding-left: 20px;
+	}
+
+	.hero h1 {
+		font-size: 42px;
+	}
+
+	.art-product-one {
+		left: 22%;
+	}
+
+	.art-product-two {
+		right: 16%;
+	}
+
+	.filter-drawer {
+		padding-right: 20px;
+		padding-left: 20px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		scroll-behavior: auto !important;
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
 	}
 }
